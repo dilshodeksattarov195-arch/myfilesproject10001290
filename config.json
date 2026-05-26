@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggerdalculate",
+        "uuid": 8419830,
+        "checksum": "w1jicb"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
